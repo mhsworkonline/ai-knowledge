@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-canvas text-slate-800 antialiased;
+}
+
+.prose-synthesis h2 {
+  @apply mb-2 mt-5 text-base font-semibold text-slate-900 first:mt-0;
+}
+.prose-synthesis p {
+  @apply mb-3 text-sm leading-relaxed;
+}
+.prose-synthesis ul,
+.prose-synthesis ol {
+  @apply mb-3 ml-5 list-disc text-sm leading-relaxed;
+}
+.prose-synthesis li {
+  @apply mb-1;
+}
+.prose-synthesis strong {
+  @apply font-semibold text-slate-900;
+}
